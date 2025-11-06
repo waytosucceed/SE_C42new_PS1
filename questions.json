@@ -1,0 +1,231 @@
+{
+  "heading": "Objects With Length",
+  "topics": [
+    {
+      "heading": "Objects With Length",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": ["Noah stands beside a railway track watching a train 180 m long pass a signal post. If the train is running at 6 m/s, how long does Noah see it take to completely pass the post?"],
+    "options": [
+      {"text": "8 seconds"},
+      {"text": "10 seconds"},
+      {"text": "20 seconds"},
+      {"text": "30 seconds"}
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 2,
+    "question": ["Olivia stands near a telegraph pole as a 240 m long farm cart passes by at 72 km/h. How long does it take to completely pass her?"],
+    "options": [
+      {"text": "10 seconds"},
+      {"text": "11 seconds"},
+      {"text": "12 seconds"},
+      {"text": "13 seconds"}
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 3,
+    "question": ["Ethan watches a farm cart run past a lamp post. The farm cart’s speed is 90 km/h, and it takes 8 seconds to pass. Find the length of the farm cart."],
+    "options": [
+      {"text": "180 m"},
+      {"text": "200 m"},
+      {"text": "210 m"},
+      {"text": "220 m"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": ["Lara observes a truck running at 108 km/h crossing a tall pole in 9 seconds. What is the length of the truck?"],
+    "options": [
+      {"text": "270 m"},
+      {"text": "280 m"},
+      {"text": "290 m"},
+      {"text": "300 m"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 5,
+    "question": ["A truck 160 m long passes a tree in 8 seconds. Find its speed in km/h."],
+    "options": [
+      {"text": "60 km/h"},
+      {"text": "65 km/h"},
+      {"text": "70 km/h"},
+      {"text": "72 km/h"}
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 6,
+    "question": ["Jack is standing near a long bridge. A 200 m long truck crosses the 100 m bridge in 20 seconds. Find the truck’s speed."],
+    "options": [
+      {"text": "45 km/h"},
+      {"text": "50 km/h"},
+      {"text": "54 km/h"},
+      {"text": "60 km/h"}
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 7,
+    "question": ["Chloe watches a 250 m container truck cross a 150 m tunnel in 25 seconds. Find its speed."],
+    "options": [
+      {"text": "57.60 km/h"},
+      {"text": "55.60 km/h"},
+      {"text": "58 km/h"},
+      {"text": "60 km/h"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "question": ["Lucas observes a 180 m train running at 72 km/h as it crosses a 120 m bridge. How long does it take to cross completely?"],
+    "options": [
+      {"text": "12 seconds"},
+      {"text": "14 seconds"},
+      {"text": "15 seconds"},
+      {"text": "16 seconds"}
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 9,
+    "question": ["Sophie times a 90 m train passing a 210 m platform at 54 km/h. How much time will it take?"],
+    "options": [
+      {"text": "15 seconds"},
+      {"text": "18 seconds"},
+      {"text": "20 seconds"},
+      {"text": "22 seconds"}
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 10,
+    "question": ["Ryan watches a 250 m long train cross a 150 m bridge in 40 seconds. Find its speed."],
+    "options": [
+      {"text": "36 km/h"},
+      {"text": "38 km/h"},
+      {"text": "40 km/h"},
+      {"text": "44 km/h"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 11,
+    "question": ["A 200 m long train passes a 100 m stationary train at 27 km/h. Find the time taken to completely pass."],
+    "options": [
+      {"text": "25 seconds"},
+      {"text": "28 seconds"},
+      {"text": "30 seconds"},
+      {"text": "40 seconds"}
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 12,
+    "question": ["A 150 m train passes a 120 m stationary train in 18 seconds. Find the train’s speed in km/h."],
+    "options": [
+      {"text": "48 km/h"},
+      {"text": "50 km/h"},
+      {"text": "52 km/h"},
+      {"text": "54 km/h"}
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 13,
+    "question": ["Two trains are on parallel tracks. One is stationary (length 250 m), and another of 350 m passes it in 30 seconds. Find the speed of the moving train."],
+    "options": [
+      {"text": "60 km/h"},
+      {"text": "70 km/h"},
+      {"text": "72 km/h"},
+      {"text": "75 km/h"}
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 14,
+    "question": ["Olivia waits near the middle of a long platform as a train zooms past at 18 m/s, taking 25 seconds to completely clear the 350 m platform. Can you find the length of the train?"],
+    "options": [
+      {"text": "100 m"},
+      {"text": "120 m"},
+      {"text": "150 m"},
+      {"text": "200 m"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 15,
+    "question": ["Henry is waiting at one end of a platform. A train moving at 22 m/s takes 30 seconds to completely cross the 460 m platform. Find the length of the train."],
+    "options": [
+      {"text": "180 m"},
+      {"text": "200 m"},
+      {"text": "210 m"},
+      {"text": "220 m"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 16,
+    "question": ["Aiden stands near the station gate as a 100 m long train speeds past him at 16 m/s, taking 25 seconds to completely cross the platform. Can you find the length of the platform?"],
+    "options": [
+      {"text": "250 m"},
+      {"text": "280 m"},
+      {"text": "300 m"},
+      {"text": "320 m"}
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 17,
+    "question": ["Sam watches a 180 m long train moving at 54 km/h pass a stationary train of 120 m and notes it took 18 seconds. Is Sam’s observation correct?"],
+    "options": [
+      {"text": "Yes"},
+      {"text": "No, it should take more time"},
+      {"text": "No, it should take less time"},
+      {"text": "Cannot be determined"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 18,
+    "question": ["A commuter notes a 250 m train going at 108 km/h passes a stationary train of 150 m in 15 seconds. Is this observation correct?"],
+    "options": [
+      {"text": "Yes"},
+      {"text": "No, it should take more time"},
+      {"text": "No, it should take less time"},
+      {"text": "Cannot be determined"}
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 19,
+    "question": ["A guard times a 300 m train at 90 km/h passing a stationary train of 200 m and records 20 seconds. Is the guard’s timing correct?"],
+    "options": [
+      {"text": "Yes"},
+      {"text": "No, it should take more time"},
+      {"text": "No, it should take less time"},
+      {"text": "Cannot be determined"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 20,
+    "question": ["A commuter says a 220 m train traveling at 15 m/s passes a stationary train of 180 m in 30 seconds. Is the commuter right?"],
+    "options": [
+      {"text": "Yes"},
+      {"text": "No, it should take more time"},
+      {"text": "No, it should take less time"},
+      {"text": "Cannot be determined"}
+    ],
+    "answer": 2
+  }
+]
+
+    }
+  ]
+}
